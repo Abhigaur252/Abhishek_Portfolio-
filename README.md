@@ -12,8 +12,6 @@ A modern, animated personal portfolio website built with **React + TypeScript + 
 
 **Abhishek Gaur**
 - 📍 Noida, India
-- 📧 abhigaur252@gmail.com
-- 📞 +91 9929588058
 - 💼 [linkedin.com/in/abhishek-gaur](https://linkedin.com/in/abhishek-gaur)
 - 🐙 [github.com/Abhigaur252](https://github.com/Abhigaur252)
 
