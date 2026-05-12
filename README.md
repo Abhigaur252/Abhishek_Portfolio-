@@ -2,9 +2,11 @@
 
 A modern, animated personal portfolio website built with **React + TypeScript + Vite**. Features a cyberpunk-inspired UI with 3D animations, glassmorphism, and smooth transitions.
 
-## 🌐 Live Preview
+## 🌐 Live Demo
 
-> Run locally at `http://localhost:5173/`
+[![Live on Vercel](https://img.shields.io/badge/Vercel-Live-brightgreen?style=for-the-badge&logo=vercel)](https://abhishek-portfolio-fawn-mu.vercel.app/)
+
+🔗 **[https://abhishek-portfolio-fawn-mu.vercel.app/](https://abhishek-portfolio-fawn-mu.vercel.app/)**
 
 ## 👤 About
 
